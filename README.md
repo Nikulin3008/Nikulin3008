@@ -17,5 +17,5 @@
 
 ### 📫 How to reach me
 
-* **Telegram:** [@твій_нік](https://t.me/твій_нік)
+* **Telegram:** [@nikulinandrii](https://t.me/твій_нік)
 * **Email:** andriinikulin3008@gmail.com
