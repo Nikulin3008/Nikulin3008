@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Andrii Nikulin 👋
 
-<!--
-**Nikulin3008/Nikulin3008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 20 y.o. Software Engineering student at **NURE**  
+📍 Based in **Ukraine**  
+💻 Aspiring developer focused on building practical projects and constantly learning new things.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+
+<p align="left">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Nikulin3008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikulin3008&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 📫 How to reach me
+
+* **Telegram:** [@твій_нік](https://t.me/твій_нік)
+* **Email:** andriinikulin3008@gmail.com
