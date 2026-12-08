@@ -17,5 +17,11 @@
 
 ### 📫 How to reach me
 
-* **Telegram:** [@nikulinandrii](https://t.me/твій_нік)
-* **Email:** andriinikulin3008@gmail.com
+<p align="left">
+  <a href="https://t.me/nikulinandrii">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:andriinikulin3008@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
